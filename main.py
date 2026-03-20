@@ -30,6 +30,6 @@ print("playing sound...")
 
 
 
-#os.system("start goofy.mp3")   # Works 100% on every Windows
+
 
 winsound.PlaySound("the_real_goofy.wav", winsound.SND_FILENAME)
